@@ -1,0 +1,13 @@
+# Apartments for Rent Near Mont Clare Station: 46
+
+> 46 rentals within 1 miles of Mont Clare Station in Elmwood Park, IL. The typical rent is $1,900 a month; a 1-bedroom is $1,495. Close enough to walk to the…
+
+## Key figures
+
+1. How much is a 1-bedroom near Mont Clare Station? $1,495 a month, the median of 9 one-bedroom rentals.
+2. How much is rent near Mont Clare Station? The typical rent within 1 miles is $1,900 a month, the median of 46 listings in December 2026.
+3. How close are these rentals to Mont Clare Station? The closest is 0.1 miles away and half of the ones shown are within 0.7 miles in a straight line, about a 14-minute walk.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/near/mont-clare-station-il](https://www.aptologia.com/us/rent/near/mont-clare-station-il)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
