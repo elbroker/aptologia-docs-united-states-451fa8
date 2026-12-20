@@ -1,0 +1,15 @@
+# 220 NW 114th Ave #21-104, Sweetwater, FL 33172
+
+> 220 NW 114th Ave #21-104, Sweetwater, FL 33172 is a 3-bedroom, 2-bath, 1,320 sq ft condo built in 1998. It last sold in February 2013 for $101,900.
+
+## At a glance
+
+1. What ZIP code is 220 NW 114th Ave #21-104 in? ZIP code 33172, in Miami-Dade County.
+2. 220 NW 114th Ave #21-104, Sweetwater, FL 33172 is a 3-bedroom, 2-bath, 1,320 sq ft condo built in 1998. It last sold in February 2013 for $101,900.
+3. When was 220 NW 114th Ave #21-104 last sold? In February 2013, for $101,900.
+4. How much is 220 NW 114th Ave #21-104 worth? Its assessed value is $326,084. The price it sells for can be different.
+5. When was 220 NW 114th Ave #21-104 built? It was built in 1998.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/220-nw-114th-ave-unit-21-104-sweetwater-fl-33172](https://www.aptologia.com/us/home/220-nw-114th-ave-unit-21-104-sweetwater-fl-33172)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
